@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 552" role="img" aria-label="A Sudoku grid with a pencil drawing a leafy branch across it">
+<rect x="6" y="6" width="540" height="540" fill="#ffffff"/>
+<rect x="366" y="246" width="60" height="60" fill="#ffd84d"/>
+<path d="M66 6V546M6 66H546" stroke="#17224d" stroke-opacity=".3" stroke-width="1.5"/>
+<path d="M126 6V546M6 126H546" stroke="#17224d" stroke-opacity=".3" stroke-width="1.5"/>
+<path d="M246 6V546M6 246H546" stroke="#17224d" stroke-opacity=".3" stroke-width="1.5"/>
+<path d="M306 6V546M6 306H546" stroke="#17224d" stroke-opacity=".3" stroke-width="1.5"/>
+<path d="M426 6V546M6 426H546" stroke="#17224d" stroke-opacity=".3" stroke-width="1.5"/>
+<path d="M486 6V546M6 486H546" stroke="#17224d" stroke-opacity=".3" stroke-width="1.5"/>
+<path d="M186 6V546M6 186H546" stroke="#17224d" stroke-width="4"/>
+<path d="M366 6V546M6 366H546" stroke="#17224d" stroke-width="4"/>
+<rect x="6" y="6" width="540" height="540" fill="none" stroke="#17224d" stroke-width="6"/>
+<g fill="#17224d" font-family="Verdana, Arial, sans-serif" font-size="30" text-anchor="middle">
+<text x="36" y="47">1</text>
+<text x="96" y="47">2</text>
+<text x="276" y="47">5</text>
+<text x="336" y="47">6</text>
+<text x="36" y="107">4</text>
+<text x="216" y="107">7</text>
+<text x="336" y="107">9</text>
+<text x="96" y="167">8</text>
+<text x="156" y="167">9</text>
+<text x="276" y="167">2</text>
+<text x="516" y="167">6</text>
+<text x="36" y="227">2</text>
+<text x="156" y="227">4</text>
+<text x="456" y="227">9</text>
+<text x="516" y="227">1</text>
+<text x="36" y="287">5</text>
+<text x="96" y="287">6</text>
+<text x="396" y="287">2</text>
+<text x="516" y="287">4</text>
+<text x="96" y="347">9</text>
+<text x="396" y="347">5</text>
+<text x="456" y="347">6</text>
+<text x="36" y="407">3</text>
+<text x="336" y="407">8</text>
+<text x="516" y="407">2</text>
+<text x="336" y="467">2</text>
+<text x="396" y="467">3</text>
+<text x="456" y="467">4</text>
+<text x="156" y="527">2</text>
+<text x="276" y="527">4</text>
+<text x="396" y="527">6</text>
+<text x="516" y="527">8</text>
+</g>
+<path d="M40 500C190 470 250 250 430 150" fill="none" stroke="#2f55d4" stroke-width="7" stroke-linecap="round"/>
+<g transform="translate(90 482) rotate(-80)"><path d="M0 0C28 -39 69 -29 92 0C69 29 28 39 0 0Z" fill="#2f55d4" stroke="#2f55d4" stroke-width="5" stroke-linejoin="round"/><path d="M8 0H66" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/></g>
+<g transform="translate(142 444) rotate(9)"><path d="M0 0C26 -36 64 -28 86 0C64 28 26 36 0 0Z" fill="#ffffff" stroke="#2f55d4" stroke-width="5" stroke-linejoin="round"/><path d="M8 0H62" stroke="#2f55d4" stroke-width="3.5" stroke-linecap="round"/></g>
+<g transform="translate(190 393) rotate(-102)"><path d="M0 0C24 -34 60 -26 80 0C60 26 24 34 0 0Z" fill="#2f55d4" stroke="#2f55d4" stroke-width="5" stroke-linejoin="round"/><path d="M8 0H58" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/></g>
+<g transform="translate(237 334) rotate(0)"><path d="M0 0C22 -31 56 -24 74 0C56 24 22 31 0 0Z" fill="#ffffff" stroke="#2f55d4" stroke-width="5" stroke-linejoin="round"/><path d="M8 0H53" stroke="#2f55d4" stroke-width="3.5" stroke-linecap="round"/></g>
+<g transform="translate(287 273) rotate(-101)"><path d="M0 0C20 -29 51 -22 68 0C51 22 20 29 0 0Z" fill="#2f55d4" stroke="#2f55d4" stroke-width="5" stroke-linejoin="round"/><path d="M8 0H49" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/></g>
+<g transform="translate(343 214) rotate(9)"><path d="M0 0C19 -26 46 -20 62 0C46 20 19 26 0 0Z" fill="#ffffff" stroke="#2f55d4" stroke-width="5" stroke-linejoin="round"/><path d="M8 0H45" stroke="#2f55d4" stroke-width="3.5" stroke-linecap="round"/></g>
+<g transform="translate(430 150) rotate(-42)" stroke="#17224d" stroke-width="4" stroke-linejoin="round"><path d="M0 0L34 -15V15Z" fill="#ffffff"/><path d="M0 0L13 -6V6Z" fill="#17224d"/><rect x="34" y="-15" width="92" height="30" fill="#ffd84d"/><path d="M34 0H126" stroke-width="2.5"/><rect x="126" y="-15" width="20" height="30" rx="5" fill="#2f55d4"/></g>
+</svg>
